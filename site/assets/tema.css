@@ -1,0 +1,11 @@
+/* Proposta C · Porto Path — Fanwood Text + Jost.
+   O malva-orquídea das colchas e do céu do pôr do sol como contraste, o violeta do crepúsculo no escuro, papel rosado. */
+:root {
+  --nome: "Fanwood Text", Georgia, serif; --serif: "Fanwood Text", Georgia, serif; --sans: "Jost", system-ui, sans-serif;
+  --peso-titulo: 400; --peso-nome: 400;
+  --fundo: #f5f0ee; --fundo-2: #ece3e2; --tinta: #2b2330; --tinta-2: #6d6170; --destaque: #8a3a69; --destaque-2: #712f56; --destaque-claro: #caa6bc; --escuro: #2a2032; --escuro-2: #3a2c45; --quartos: #2a2032; --claro: #f5f0ee; --bloco: #ddc8d1;
+  --letra: 16.5px; --letra-tm: calc(16.5px - .5px);
+}
+.hero__titulo > span + span { font-style: italic; }
+
+/* Porto Path, ronda 2 (26/11): composição «crepusculo», sem ajustes próprios (o cobre da ronda 1 saiu). */
